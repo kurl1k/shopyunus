@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+.env
+venv/
+env/
+
+# PostgreSQL
+*.sql.bak
+postgresql.conf
+pg_log/
